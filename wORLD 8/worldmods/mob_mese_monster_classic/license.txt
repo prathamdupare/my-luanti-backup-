@@ -1,0 +1,9 @@
+Licenses:
+
+Code by TenPlus1 (MIT)
+
+SFX by Cyberpangolin (WTFPL)
+
+Model by Zeg9 (CC BY-SA 3.0)
+
+Texture by Zeg9 and edited by TenPlus1 (CC BY-SA 3.0)
