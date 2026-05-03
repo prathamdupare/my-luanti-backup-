@@ -1,0 +1,2 @@
+#File Name		Time	Gain	Title
+MyExampleMusic	3:01	0.7	My Example music
